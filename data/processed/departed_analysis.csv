@@ -1,0 +1,41 @@
+Player,GA90_at_utd,Mins_at_utd,Seasons_at_utd,GA90_post_raw,GA90_post_adj,Mins_post,Leagues_post,GA90_delta,GA90_delta_raw,Verdict
+Aaron Wan-Bissaka,0.0788,11138,5,0.1435,0.1435,5235.0,Premier League,0.065,0.065,Slight Improvement
+Alejandro Garnacho,0.5027,5333,3,0.355,0.355,1268.0,Premier League,-0.148,-0.148,Slight Decline
+Alexis Sanchez,0.4195,1923,2,0.772,0.6723,7700.0,"Serie A, Ligue 1",0.253,0.352,CLUB FAILED PLAYER
+Ander Herrera,0.2914,17072,10,0.2656,0.2148,10432.0,"Ligue 1, La Liga",-0.077,-0.026,Slight Decline
+Andre Onana,0.0,6480,2,0.036,0.022,2526.0,Süper Lig,0.022,0.036,Similar Output
+Andreas Pereira,0.2705,4166,4,0.3157,0.3157,14636.0,Premier League,0.045,0.045,Similar Output
+Anthony Elanga,0.3657,1795,3,0.3997,0.3997,6253.0,Premier League,0.034,0.034,Similar Output
+Anthony Martial,0.5624,13131,9,0.526,0.2175,1847.0,"Super League, Liga MX",-0.345,-0.036,Player Issue
+Antony,0.1453,3267,3,0.515,0.5,2447.0,La Liga,0.355,0.37,CLUB FAILED PLAYER
+Ashley Young,0.2497,27632,18,0.1392,0.1316,17732.0,"Serie A, Premier League",-0.118,-0.11,Slight Decline
+Chris Smalling,0.066,16251,9,0.0953,0.0777,14599.0,"Serie A, Pro League",0.012,0.029,Similar Output
+Christian Eriksen,0.295,8500,6,0.448,0.399,4820.0,Bundesliga,0.104,0.153,Slight Improvement
+Cristiano Ronaldo,0.6422,17515,8,1.1883,0.713,7866.0,Pro League,0.071,0.546,Slight Improvement
+Daley Blind,0.093,7475,4,0.1028,0.0775,16093.0,"Eredivisie, La Liga",-0.016,0.01,Similar Output
+Daniel James,0.25,3323,3,0.3647,0.268,8841.0,"Premier League, Championship",0.018,0.115,Similar Output
+David de Gea,0.0,37288,12,0.0,0.0,6480.0,Serie A,0.0,0.0,Similar Output
+Dean Henderson,0.0,1125,1,0.0,0.0,8370.0,Premier League,0.0,0.0,Similar Output
+Donny van de Beek,0.3988,769,4,0.1265,0.1225,1462.0,La Liga,-0.276,-0.272,Player Issue
+Edinson Cavani,0.6015,2141,2,0.395,0.2707,4084.0,"La Liga, Liga Argentina",-0.331,-0.206,Player Issue
+Eric Bailly,0.015,9960,12,0.0182,0.0177,6466.0,"Ligue 1, La Liga",0.003,0.003,Similar Output
+Fred,0.1708,8871,5,0.35,0.21,6097.0,Süper Lig,0.039,0.179,Similar Output
+Henrikh Mkhitaryan,0.4605,2270,2,0.4439,0.3988,17138.0,"Premier League, Serie A",-0.062,-0.017,Slight Decline
+Jadon Sancho,0.255,3665,3,0.2815,0.2815,2640.0,Premier League,0.027,0.027,Similar Output
+Jesse Lingard,0.3267,7774,6,0.282,0.1693,5850.0,"Premier League, K League",-0.157,-0.045,Player Issue
+Juan Mata,0.3974,12743,9,0.76,0.456,2266.0,A-League,0.059,0.363,Slight Improvement
+Marcos Rojo,0.021,11296,12,0.123,0.064,6336.0,Liga Argentina,0.043,0.102,Similar Output
+Marcus Rashford,0.5643,19638,10,0.7905,0.779,2207.0,"Premier League, La Liga",0.215,0.226,CLUB FAILED PLAYER
+Marouane Fellaini,0.2027,6981,6,0.5552,0.2112,7559.0,Super League,0.009,0.353,Similar Output
+Mason Greenwood,0.54,4413,3,0.836,0.6185,5266.0,Ligue 1,0.079,0.296,Slight Improvement
+Matteo Darmian,0.0118,4144,4,0.2017,0.1775,11562.0,Serie A,0.166,0.19,CLUB FAILED PLAYER
+Michael Carrick,0.1246,23939,12,,,,,,,Retired/No Data
+Nemanja Matic,0.0938,9623,5,0.0614,0.0528,8803.0,"Serie A, Ligue 1",-0.041,-0.032,Similar Output
+Paul Pogba,0.4126,12283,7,0.0,0.0,284.0,"Serie A, Ligue 1",-0.413,-0.413,Player Issue
+Phil Jones,0.0397,13030,10,,,,,,,Retired/No Data
+Raphael Varane,0.0547,5117,3,0.0,0.0,22.0,Serie A,-0.055,-0.055,Slight Decline
+Rasmus Hojlund,0.3395,4162,2,0.556,0.489,2750.0,Serie A,0.149,0.217,Slight Improvement
+Romelu Lukaku,0.6135,5003,2,0.9251,0.8219,14640.0,"Serie A, Premier League",0.208,0.312,CLUB FAILED PLAYER
+Victor Lindelof,0.0474,15315,8,0.095,0.095,948.0,Premier League,0.048,0.048,Similar Output
+Wayne Rooney,0.7776,31690,13,0.5388,0.3612,8749.0,"Premier League, MLS",-0.416,-0.239,Player Issue
+Zlatan Ibrahimovic,0.406,2544,2,1.0708,0.8052,8623.0,"MLS, Serie A",0.399,0.665,CLUB FAILED PLAYER

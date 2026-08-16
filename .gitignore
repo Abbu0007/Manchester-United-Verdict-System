@@ -1,0 +1,27 @@
+# Large third party source files, too big for GitHub or simply
+# unused. See README for exactly how to obtain each one again.
+data/raw/players.csv
+data/raw/kaggle/database.sqlite
+data/raw/kaggle/player_performances.csv
+data/raw/kaggle/transfer_history.csv
+data/raw/kaggle/player_teammates_played_with.csv
+data/raw/kaggle/player_market_value.csv
+data/raw/kaggle/team_competitions_seasons.csv
+data/raw/kaggle/player_injuries.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS and editor clutter
+.DS_Store
+*.swp
+.vscode/

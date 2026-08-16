@@ -1,0 +1,2 @@
+Model,R2_in_sample,R2_LOO,LOO_MAE,N_Training
+xgboost_finish_xi.pkl,0.9846,0.6368,2.8699,200

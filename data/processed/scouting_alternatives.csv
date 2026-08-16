@@ -1,0 +1,26 @@
+Target_Player,Target_GA90_utd,Similar_Player,Similar_Club,Similar_Season,Similar_GA90,Cosine_Sim
+Marcus Rashford,0.564,Gabriel Jesus (363205),Manchester City,20/21,0.576,1.0
+Marcus Rashford,0.564,Michail Antonio (104124),West Ham United,16/17,0.576,1.0
+Marcus Rashford,0.564,Jamie Vardy (197838),Leicester City,24/25,0.478,1.0
+Marcus Rashford,0.564,Harvey Barnes (398065),Leicester City,20/21,0.669,1.0
+Marcus Rashford,0.564,Álvaro Negredo (18644),Middlesbrough FC,16/17,0.464,1.0
+Jadon Sancho,0.255,Heung-min Son (91845),Tottenham Hotspur,20/21,0.973,1.0
+Jadon Sancho,0.255,Dean Huijsen (890290),AFC Bournemouth,24/25,0.201,1.0
+Jadon Sancho,0.255,Michael Keane (118534),Everton FC,21/22,0.201,1.0
+Jadon Sancho,0.255,Callum Wilson (123682),AFC Bournemouth,18/19,0.986,1.0
+Jadon Sancho,0.255,Michael Obafemi (444208),Southampton FC,19/20,0.306,1.0
+Anthony Martial,0.562,İlkay Gündoğan (53622),Manchester City,21/22,0.524,1.0
+Anthony Martial,0.562,Jarrod Bowen (314875),West Ham United,23/24,0.832,1.0
+Anthony Martial,0.562,Joshua King (91059),AFC Bournemouth,17/18,0.429,1.0
+Anthony Martial,0.562,Antoine Semenyo (583255),AFC Bournemouth,23/24,0.429,1.0
+Anthony Martial,0.562,Sadio Mané (200512),Liverpool FC,16/17,0.857,1.0
+Romelu Lukaku,0.613,Jamie Vardy (197838),Leicester City,19/20,1.029,1.0
+Romelu Lukaku,0.613,Jordan Ayew (108354),Crystal Palace,19/20,0.382,1.0
+Romelu Lukaku,0.613,Tomáš Souček (283628),West Ham United,24/25,0.404,1.0
+Romelu Lukaku,0.613,Jamie Vardy (197838),Leicester City,18/19,0.832,1.0
+Romelu Lukaku,0.613,Erling Haaland (418560),Manchester City,22/23,1.616,1.0
+Fred,0.171,Mason Mount (346483),Chelsea FC,21/22,0.844,1.0
+Fred,0.171,Darwin Núñez (546543),Liverpool FC,23/24,0.75,1.0
+Fred,0.171,Julián Alvarez (576024),Manchester City,23/24,0.75,1.0
+Fred,0.171,Leon Bailey (387626),Aston Villa,23/24,0.698,1.0
+Fred,0.171,James Maddison (294057),Leicester City,22/23,0.814,1.0

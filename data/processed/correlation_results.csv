@@ -1,0 +1,5 @@
+Variable,Column,Pearson_r,p_value,Significant
+League Points,pts,0.3621,0.3038,False
+League Position (lower=better),pos,-0.3352,0.3437,False
+Goal Difference,gd,0.4198,0.2271,False
+Transfer Spend (M EUR),Transfer_Spend_M,0.3279,0.355,False

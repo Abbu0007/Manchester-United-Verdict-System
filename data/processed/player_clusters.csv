@@ -1,0 +1,232 @@
+Player,Season,Position,Goals_p90,Assists_p90,GA_p90,PQS,Cluster,Cluster_Label,PCA_1,PCA_2
+Paul Pogba,2016-2017,MF,0.186,0.124,0.31,-0.1505,2,Solid Contributor,0.2388,0.304
+David de Gea,2016-2017,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Ander Herrera,2016-2017,MF,0.045,0.226,0.271,-0.128,2,Solid Contributor,0.1691,-0.6424
+Zlatan Ibrahimovic,2016-2017,FW,0.654,0.21,0.865,1.0555,1,Elite Performer,3.7511,1.5383
+Antonio Valencia,2016-2017,DF,0.024,0.119,0.143,0.8964,0,Key Player,-0.0605,-1.1346
+Eric Bailly,2016-2017,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Daley Blind,2016-2017,DF,0.028,0.056,0.084,0.1111,3,Low Impact,-0.8373,-0.4467
+Marcos Rojo,2016-2017,DF,0.0,0.064,0.064,-0.1288,3,Low Impact,-1.0539,-0.4452
+Marcus Rashford,2016-2017,FW,0.322,0.117,0.439,-0.3628,2,Solid Contributor,0.7687,1.1083
+Juan Mata,2016-2017,MF,0.33,0.165,0.495,0.5083,2,Solid Contributor,1.5582,0.4602
+Michael Carrick,2016-2017,MF,0.033,0.033,0.067,-1.0714,3,Low Impact,-1.5678,0.4026
+Marouane Fellaini,2016-2017,MF,0.034,0.169,0.203,-0.4313,3,Low Impact,-0.3949,-0.3536
+Chris Smalling,2016-2017,DF,0.069,0.0,0.069,-0.1243,3,Low Impact,-1.0983,0.0436
+Henrikh Mkhitaryan,2016-2017,FW,0.394,0.574,0.968,1.0658,1,Elite Performer,4.6859,-0.6342
+Anthony Martial,2016-2017,MF,0.287,0.251,0.538,0.773,2,Solid Contributor,2.009,-0.1349
+Wayne Rooney,2016-2017,MF,0.298,0.373,0.671,1.3817,1,Elite Performer,3.1319,-0.7866
+Matteo Darmian,2016-2017,DF,0.0,0.077,0.077,0.0434,3,Low Impact,-0.8841,-0.5898
+Phil Jones,2016-2017,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Jesse Lingard,2016-2017,MF,0.205,0.082,0.286,-0.2882,2,Solid Contributor,0.002,0.5896
+Sergio Romero,2016-2017,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Ashley Young,2016-2017,DF,0.0,0.063,0.063,-0.142,3,Low Impact,-1.0669,-0.4341
+Luke Shaw,2016-2017,DF,0.0,0.066,0.066,-0.1023,3,Low Impact,-1.0277,-0.4675
+Nemanja Matic,2017-2018,MF,0.043,0.043,0.087,-0.9921,3,Low Impact,-1.4147,0.3736
+David de Gea,2017-2018,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Romelu Lukaku,2017-2018,FW,0.597,0.199,0.795,0.8226,1,Elite Performer,3.2711,1.4433
+Chris Smalling,2017-2018,DF,0.091,0.0,0.091,0.1475,3,Low Impact,-0.846,-0.0275
+Antonio Valencia,2017-2018,DF,0.079,0.026,0.105,0.3437,3,Low Impact,-0.6441,-0.2779
+Ashley Young,2017-2018,DF,0.058,0.175,0.233,2.0585,0,Key Player,1.0605,-1.8675
+Paul Pogba,2017-2018,MF,0.188,0.376,0.563,1.0377,1,Elite Performer,2.4159,-1.0971
+Marcus Rashford,2017-2018,MF,0.436,0.268,0.704,1.3353,1,Elite Performer,3.1556,0.1686
+Juan Mata,2017-2018,MF,0.101,0.236,0.338,0.1022,2,Solid Contributor,0.6343,-0.5488
+Jesse Lingard,2017-2018,MF,0.442,0.204,0.646,1.0541,1,Elite Performer,2.6456,0.5419
+Victor Lindelof,2017-2018,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Anthony Martial,2017-2018,MF,0.423,0.346,0.77,1.6615,1,Elite Performer,3.7422,-0.3019
+Ander Herrera,2017-2018,MF,0.081,0.081,0.163,-0.6905,3,Low Impact,-0.8327,0.263
+Phil Jones,2017-2018,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Alexis Sanchez,2017-2018,MF,0.176,0.294,0.47,0.6156,2,Solid Contributor,1.6334,-0.6718
+Henrikh Mkhitaryan,2017-2018,MF,0.132,0.33,0.462,0.6422,2,Solid Contributor,1.6475,-0.9904
+Eric Bailly,2017-2018,DF,0.066,0.0,0.066,-0.1614,3,Low Impact,-1.1327,0.0533
+Luke Shaw,2017-2018,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Scott McTominay,2017-2018,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Daley Blind,2017-2018,DF,0.073,0.146,0.219,1.8596,0,Key Player,0.8539,-1.5934
+Matteo Darmian,2017-2018,DF,0.0,0.163,0.163,1.1829,0,Key Player,0.2388,-1.5464
+Marcos Rojo,2017-2018,DF,0.099,0.099,0.198,1.558,0,Key Player,0.5383,-1.1546
+Marouane Fellaini,2017-2018,MF,0.505,0.0,0.505,0.2999,2,Solid Contributor,1.3145,1.8492
+Sergio Romero,2017-2018,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+David de Gea,2018-2019,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Paul Pogba,2018-2019,MF,0.36,0.247,0.607,0.9906,1,Elite Performer,2.4647,0.0826
+Luke Shaw,2018-2019,DF,0.025,0.126,0.151,1.0015,0,Key Player,0.0423,-1.2157
+Ashley Young,2018-2019,DF,0.051,0.076,0.127,0.6603,0,Key Player,-0.3124,-0.7436
+Victor Lindelof,2018-2019,DF,0.026,0.026,0.051,-0.3208,3,Low Impact,-1.2592,-0.1012
+Nemanja Matic,2018-2019,MF,0.033,0.033,0.067,-1.0714,3,Low Impact,-1.5678,0.4026
+Marcus Rashford,2018-2019,FW,0.357,0.219,0.576,0.0233,2,Solid Contributor,1.7732,0.7661
+Romelu Lukaku,2018-2019,FW,0.445,0.089,0.534,0.0019,2,Solid Contributor,1.4049,1.53
+Chris Smalling,2018-2019,DF,0.03,0.0,0.03,-0.6061,3,Low Impact,-1.5455,0.1697
+Anthony Martial,2018-2019,FW,0.458,0.076,0.535,0.0159,2,Solid Contributor,1.3998,1.6169
+Jesse Lingard,2018-2019,FW,0.205,0.123,0.329,-0.7614,2,Solid Contributor,0.0119,0.7939
+Ander Herrera,2018-2019,MF,0.129,0.129,0.259,-0.3096,2,Solid Contributor,-0.0977,0.1233
+Juan Mata,2018-2019,MF,0.304,0.101,0.405,0.1235,2,Solid Contributor,0.8333,0.7479
+Phil Jones,2018-2019,DF,0.0,0.052,0.052,-0.2878,3,Low Impact,-1.2105,-0.3117
+Fred,2018-2019,MF,0.056,0.111,0.167,-0.6325,3,Low Impact,-0.7459,0.029
+Diogo Dalot,2018-2019,FW,0.0,0.116,0.116,-1.5081,3,Low Impact,-1.453,0.3164
+Alexis Sanchez,2018-2019,FW,0.145,0.29,0.435,-0.5469,2,Solid Contributor,0.847,-0.0563
+Scott McTominay,2018-2019,MF,0.079,0.0,0.079,-1.0794,3,Low Impact,-1.5459,0.7101
+Eric Bailly,2018-2019,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Marouane Fellaini,2018-2019,MF,0.157,0.079,0.236,-0.4558,3,Low Impact,-0.3429,0.4777
+Andreas Pereira,2018-2019,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Antonio Valencia,2018-2019,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Matteo Darmian,2018-2019,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Sergio Romero,2018-2019,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Harry Maguire,2019-2020,DF,0.054,0.036,0.091,0.177,3,Low Impact,-0.793,-0.3136
+Victor Lindelof,2019-2020,DF,0.022,0.044,0.066,-0.122,3,Low Impact,-1.0627,-0.2939
+Aaron Wan-Bissaka,2019-2020,DF,0.0,0.088,0.088,0.1891,3,Low Impact,-0.7405,-0.7121
+David de Gea,2019-2020,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Fred,2019-2020,MF,0.05,0.101,0.151,-0.6989,3,Low Impact,-0.8721,0.0688
+Anthony Martial,2019-2020,FW,0.583,0.228,0.811,0.8485,1,Elite Performer,3.3948,1.287
+Marcus Rashford,2019-2020,MF,0.572,0.234,0.807,1.6179,1,Elite Performer,3.7796,0.7217
+Daniel James,2019-2020,MF,0.118,0.178,0.296,-0.1171,2,Solid Contributor,0.2465,-0.1792
+Mason Greenwood,2019-2020,MF,0.582,0.103,0.684,1.0311,1,Elite Performer,2.7139,1.4804
+Nemanja Matic,2019-2020,MF,0.035,0.106,0.141,-0.724,3,Low Impact,-0.9299,0.0008
+Luke Shaw,2019-2020,DF,0.036,0.071,0.107,0.4087,0,Key Player,-0.5497,-0.6395
+Brandon Williams,2019-2020,DF,0.036,0.0,0.036,-0.532,3,Low Impact,-1.4767,0.1503
+Scott McTominay,2019-2020,MF,0.176,0.035,0.211,-0.601,3,Low Impact,-0.5937,0.7742
+Andreas Pereira,2019-2020,MF,0.078,0.157,0.235,-0.3452,2,Solid Contributor,-0.2026,-0.169
+Juan Mata,2019-2020,MF,0.137,0.319,0.455,0.6048,2,Solid Contributor,1.5833,-0.9153
+Jesse Lingard,2019-2020,MF,0.0,0.095,0.095,-0.889,3,Low Impact,-1.2595,-0.0314
+Bruno Fernandes,2019-2020,MF,0.592,0.395,0.987,2.437,1,Elite Performer,5.2951,-0.1233
+Paul Pogba,2019-2020,MF,0.055,0.055,0.11,-0.8988,3,Low Impact,-1.2341,0.3389
+Sergio Romero,2019-2020,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Ashley Young,2019-2020,DF,0.068,0.068,0.137,0.774,0,Key Player,-0.2146,-0.7149
+Eric Bailly,2019-2020,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Axel Tuanzebe,2019-2020,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Odion Ighalo,2019-2020,FW,0.735,0.147,0.882,1.18,1,Elite Performer,3.8335,2.0032
+Diogo Dalot,2019-2020,DF,0.156,0.0,0.156,0.9506,0,Key Player,-0.1006,-0.2377
+Phil Jones,2019-2020,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Tahith Chong,2019-2020,FW,0.0,0.384,0.384,-0.8203,2,Solid Contributor,0.5537,-0.8098
+Aaron Wan-Bissaka,2020-2021,DF,0.038,0.115,0.153,1.0164,0,Key Player,0.0478,-1.1354
+Harry Maguire,2020-2021,DF,0.039,0.019,0.058,-0.2432,3,Low Impact,-1.1942,-0.0707
+Bruno Fernandes,2020-2021,MF,0.551,0.354,0.905,2.1116,1,Elite Performer,4.6672,-0.004
+Marcus Rashford,2020-2021,MF,0.456,0.282,0.738,1.4658,1,Elite Performer,3.4103,0.1439
+Victor Lindelof,2020-2021,DF,0.022,0.045,0.067,-0.1088,3,Low Impact,-1.0497,-0.305
+Fred,2020-2021,MF,0.024,0.048,0.072,-1.032,3,Low Impact,-1.5024,0.2951
+Luke Shaw,2020-2021,DF,0.025,0.149,0.173,1.2966,0,Key Player,0.3354,-1.4662
+Scott McTominay,2020-2021,MF,0.052,0.026,0.079,-1.0428,3,Low Impact,-1.5004,0.4925
+David de Gea,2020-2021,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Mason Greenwood,2020-2021,FW,0.344,0.143,0.487,-0.2179,2,Solid Contributor,1.1147,1.0533
+Paul Pogba,2020-2021,MF,0.189,0.409,0.597,1.1959,1,Elite Performer,2.7063,-1.2787
+Anthony Martial,2020-2021,FW,0.261,0.186,0.447,-0.4021,2,Solid Contributor,0.866,0.6674
+Dean Henderson,2020-2021,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Edinson Cavani,2020-2021,FW,0.698,0.205,0.903,1.1976,1,Elite Performer,4.0134,1.6679
+Nemanja Matic,2020-2021,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Alex Telles,2020-2021,MF,0.0,0.051,0.051,-1.0956,3,Low Impact,-1.6378,0.2142
+Eric Bailly,2020-2021,DF,0.0,0.053,0.053,-0.2746,3,Low Impact,-1.1975,-0.3228
+Daniel James,2020-2021,FW,0.296,0.119,0.415,-0.4499,2,Solid Contributor,0.6049,1.0355
+Donny van de Beek,2020-2021,MF,0.123,0.061,0.184,-0.6504,3,Low Impact,-0.7259,0.4872
+Axel Tuanzebe,2020-2021,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Juan Mata,2020-2021,MF,0.312,0.312,0.625,1.1424,1,Elite Performer,2.7045,-0.4089
+Brandon Williams,2020-2021,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+David de Gea,2021-2022,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Bruno Fernandes,2021-2022,MF,0.234,0.327,0.561,0.9584,1,Elite Performer,2.3066,-0.7009
+Cristiano Ronaldo,2021-2022,FW,0.682,0.369,1.051,1.5617,1,Elite Performer,5.1313,0.9392
+Harry Maguire,2021-2022,DF,0.057,0.0,0.057,-0.2726,3,Low Impact,-1.2359,0.0824
+Scott McTominay,2021-2022,MF,0.06,0.03,0.09,-1.0,3,Low Impact,-1.4155,0.4919
+Victor Lindelof,2021-2022,DF,0.0,0.061,0.061,-0.1685,3,Low Impact,-1.093,-0.4119
+Fred,2021-2022,MF,0.139,0.174,0.313,-0.0679,2,Solid Contributor,0.3531,-0.1008
+Jadon Sancho,2021-2022,MF,0.181,0.326,0.508,0.784,2,Solid Contributor,1.9453,-0.8373
+Raphael Varane,2021-2022,DF,0.038,0.038,0.076,-0.0039,3,Low Impact,-0.9576,-0.2788
+Diogo Dalot,2021-2022,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Aaron Wan-Bissaka,2021-2022,DF,0.0,0.081,0.081,0.0964,3,Low Impact,-0.8319,-0.6343
+Luke Shaw,2021-2022,DF,0.0,0.204,0.204,1.7262,0,Key Player,0.7741,-2.0026
+Alex Telles,2021-2022,MF,0.044,0.178,0.222,-0.3567,2,Solid Contributor,-0.2504,-0.3771
+Paul Pogba,2021-2022,MF,0.051,0.456,0.507,0.9718,2,Solid Contributor,2.1871,-1.9103
+Mason Greenwood,2021-2022,MF,0.319,0.106,0.425,0.1956,2,Solid Contributor,0.9771,0.7601
+Nemanja Matic,2021-2022,MF,0.0,0.215,0.215,-0.3253,2,Solid Contributor,-0.2276,-0.7013
+Marcus Rashford,2021-2022,MF,0.272,0.109,0.38,0.0555,2,Solid Contributor,0.684,0.618
+Anthony Elanga,2021-2022,MF,0.186,0.124,0.311,-0.1486,2,Solid Contributor,0.242,0.3037
+Edinson Cavani,2021-2022,FW,0.098,0.0,0.098,-1.4581,3,Low Impact,-1.6478,1.0461
+Jesse Lingard,2021-2022,MF,0.321,0.16,0.481,0.4557,2,Solid Contributor,1.4548,0.464
+Eric Bailly,2021-2022,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+David de Gea,2022-2023,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Bruno Fernandes,2022-2023,MF,0.244,0.227,0.471,0.5211,2,Solid Contributor,1.5139,-0.1159
+Marcus Rashford,2022-2023,FW,0.63,0.189,0.819,0.9152,1,Elite Performer,3.4259,1.5671
+Casemiro,2022-2023,MF,0.063,0.147,0.21,-0.4408,3,Low Impact,-0.3894,-0.1532
+Luke Shaw,2022-2023,DF,0.025,0.148,0.173,1.2931,0,Key Player,0.3296,-1.4605
+Lisandro Martinez,2022-2023,DF,0.026,0.0,0.026,-0.6556,3,Low Impact,-1.5914,0.1827
+Diogo Dalot,2022-2023,DF,0.056,0.056,0.111,0.4474,0,Key Player,-0.5234,-0.532
+Antony,2022-2023,MF,0.233,0.087,0.32,-0.1721,2,Solid Contributor,0.2362,0.6362
+Christian Eriksen,2022-2023,MF,0.118,0.353,0.471,0.7049,2,Solid Contributor,1.7513,-1.1562
+Tyrell Malacia,2022-2023,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Raphael Varane,2022-2023,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Aaron Wan-Bissaka,2022-2023,DF,0.0,0.035,0.035,-0.513,3,Low Impact,-1.4325,-0.1227
+Victor Lindelof,2022-2023,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Jadon Sancho,2022-2023,MF,0.127,0.422,0.548,1.0562,1,Elite Performer,2.4018,-1.517
+Fred,2022-2023,MF,0.235,0.196,0.431,0.3463,2,Solid Contributor,1.1869,0.0331
+Scott McTominay,2022-2023,MF,0.158,0.053,0.211,-0.5747,3,Low Impact,-0.5597,0.6255
+Wout Weghorst,2022-2023,MF,0.107,0.054,0.161,-0.7351,3,Low Impact,-0.8935,0.4835
+Harry Maguire,2022-2023,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Anthony Martial,2022-2023,FW,0.564,0.188,0.752,0.6784,1,Elite Performer,2.9646,1.4081
+Alejandro Garnacho,2022-2023,MF,0.37,0.296,0.666,1.2532,1,Elite Performer,2.9532,-0.1642
+Cristiano Ronaldo,2022-2023,FW,0.256,0.171,0.427,-0.4584,2,Solid Contributor,0.7192,0.7181
+Marcel Sabitzer,2022-2023,MF,0.086,0.0,0.086,-1.0568,3,Low Impact,-1.4989,0.7289
+Anthony Elanga,2022-2023,MF,0.0,0.251,0.251,-0.1562,2,Solid Contributor,0.0819,-0.9023
+Andre Onana,2023-2024,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Diogo Dalot,2023-2024,DF,0.062,0.103,0.165,1.1539,0,Key Player,0.1663,-1.0795
+Bruno Fernandes,2023-2024,MF,0.21,0.14,0.35,0.0023,2,Solid Contributor,0.5375,0.2789
+Alejandro Garnacho,2023-2024,MF,0.253,0.126,0.379,0.0758,2,Solid Contributor,0.7059,0.472
+Rasmus Hojlund,2023-2024,FW,0.469,0.059,0.527,0.0089,2,Solid Contributor,1.3425,1.7152
+Marcus Rashford,2023-2024,MF,0.236,0.148,0.384,0.1241,2,Solid Contributor,0.7809,0.3037
+Scott McTominay,2023-2024,MF,0.323,0.097,0.42,0.1663,2,Solid Contributor,0.9265,0.821
+Casemiro,2023-2024,MF,0.0,0.112,0.112,-0.8091,3,Low Impact,-1.1133,-0.1263
+Aaron Wan-Bissaka,2023-2024,DF,0.038,0.226,0.264,2.4872,0,Key Player,1.4971,-2.3701
+Kobbie Mainoo,2023-2024,MF,0.194,0.039,0.233,-0.5239,3,Low Impact,-0.4384,0.7999
+Harry Maguire,2023-2024,DF,0.039,0.0,0.039,-0.495,3,Low Impact,-1.4423,0.1406
+Raphael Varane,2023-2024,DF,0.041,0.0,0.041,-0.4703,3,Low Impact,-1.4194,0.1342
+Victor Lindelof,2023-2024,DF,0.046,0.092,0.138,0.8105,0,Key Player,-0.1608,-0.9054
+Antony,2023-2024,MF,0.046,0.092,0.138,-0.7541,3,Low Impact,-0.9764,0.1083
+Jonny Evans,2023-2024,DF,0.0,0.056,0.056,-0.2348,3,Low Impact,-1.1583,-0.3562
+Sofyan Amrabat,2023-2024,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Christian Eriksen,2023-2024,MF,0.063,0.188,0.251,-0.2482,2,Solid Contributor,-0.0368,-0.3821
+Luke Shaw,2023-2024,DF,0.0,0.077,0.077,0.0434,3,Low Impact,-0.8841,-0.5898
+Lisandro Martinez,2023-2024,DF,0.1,0.0,0.1,0.2587,3,Low Impact,-0.7428,-0.0566
+Mason Mount,2023-2024,MF,0.119,0.237,0.356,0.1633,2,Solid Contributor,0.7606,-0.506
+Sergio Reguilon,2023-2024,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Anthony Martial,2023-2024,FW,0.283,0.142,0.425,-0.437,2,Solid Contributor,0.6877,0.9067
+Amad Diallo,2023-2024,MF,0.38,0.19,0.57,0.7876,1,Elite Performer,2.1089,0.4543
+Bruno Fernandes,2024-2025,MF,0.347,0.329,0.676,1.3337,1,Elite Performer,3.0825,-0.4099
+Andre Onana,2024-2025,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Noussair Mazraoui,2024-2025,DF,0.0,0.04,0.04,-0.4468,3,Low Impact,-1.3672,-0.1782
+Diogo Dalot,2024-2025,DF,0.113,0.18,0.293,2.8042,0,Key Player,1.7565,-2.1008
+Alejandro Garnacho,2024-2025,MF,0.277,0.252,0.529,0.7453,2,Solid Contributor,1.9504,-0.1672
+Rasmus Hojlund,2024-2025,FW,0.292,0.058,0.35,-0.6207,2,Solid Contributor,0.1206,1.282
+Matthijs de Ligt,2024-2025,DF,0.058,0.0,0.058,-0.2602,3,Low Impact,-1.2244,0.0792
+Manuel Ugarte,2024-2025,MF,0.062,0.188,0.25,-0.2514,2,Solid Contributor,-0.0435,-0.3848
+Casemiro,2024-2025,MF,0.033,0.065,0.098,-0.923,3,Low Impact,-1.2958,0.2243
+Harry Maguire,2024-2025,DF,0.032,0.097,0.129,0.7038,0,Key Player,-0.256,-0.9158
+Amad Diallo,2024-2025,MF,0.359,0.261,0.62,1.0531,1,Elite Performer,2.5784,0.0018
+Lisandro Martinez,2024-2025,DF,0.067,0.067,0.133,0.729,0,Key Player,-0.2537,-0.6898
+Joshua Zirkzee,2024-2025,FW,0.239,0.199,0.439,-0.4457,2,Solid Contributor,0.8148,0.5586
+Kobbie Mainoo,2024-2025,MF,0.087,0.044,0.131,-0.8468,3,Low Impact,-1.1138,0.4859
+Leny Yoro,2024-2025,DF,0.044,0.088,0.131,0.7231,0,Key Player,-0.2432,-0.8491
+Christian Eriksen,2024-2025,MF,0.092,0.229,0.32,0.0364,2,Solid Contributor,0.5073,-0.5332
+Patrick Dorgu,2024-2025,FW,0.237,0.0,0.237,-0.9647,3,Low Impact,-0.6919,1.3897
+Marcus Rashford,2024-2025,MF,0.241,0.181,0.423,0.2972,2,Solid Contributor,1.1014,0.1326
+Victor Lindelof,2024-2025,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Mason Mount,2024-2025,MF,0.093,0.0,0.093,-1.0341,3,Low Impact,-1.4519,0.7476
+Altay Bayindir,2024-2025,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Jonny Evans,2024-2025,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Luke Shaw,2024-2025,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Toby Collyer,2024-2025,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Luke Shaw,2025-2026,DF,0.028,0.028,0.056,-0.2598,3,Low Impact,-1.2028,-0.1353
+Bruno Fernandes,2025-2026,MF,0.245,0.598,0.843,2.2669,1,Elite Performer,4.7106,-2.1843
+Senne Lammens,2025-2026,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662
+Diogo Dalot,2025-2026,DF,0.034,0.102,0.136,0.7947,0,Key Player,-0.1678,-0.9778
+Matheus Cunha,2025-2026,MF,0.337,0.067,0.404,0.0706,2,Solid Contributor,0.7625,1.026
+Bryan Mbeumo,2025-2026,FW,0.509,0.407,0.916,1.0453,1,Elite Performer,4.2262,0.3518
+Casemiro,2025-2026,MF,0.314,0.07,0.383,0.0083,2,Solid Contributor,0.6307,0.948
+Amad Diallo,2025-2026,MF,0.074,0.111,0.186,-0.5723,3,Low Impact,-0.6218,0.0768
+Leny Yoro,2025-2026,DF,0.0,0.049,0.049,-0.3275,3,Low Impact,-1.2497,-0.2784
+Benjamin Sesko,2025-2026,FW,0.592,0.049,0.642,0.4222,1,Elite Performer,2.1191,2.0616
+Kobbie Mainoo,2025-2026,MF,0.039,0.116,0.155,-0.6641,3,Low Impact,-0.817,-0.0444
+Harry Maguire,2025-2026,DF,0.103,0.103,0.205,1.6507,0,Key Player,0.6292,-1.2066
+Patrick Dorgu,2025-2026,FW,0.204,0.408,0.612,-0.0346,2,Solid Contributor,2.1363,-0.4064
+Rasmus Hojlund,2025-2026,FW,0.244,0.0,0.244,-0.9399,3,Low Impact,-0.6438,1.4071
+Lisandro Martinez,2025-2026,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Matthijs de Ligt,2025-2026,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Mason Mount,2025-2026,MF,0.244,0.081,0.326,-0.1628,2,Solid Contributor,0.2617,0.6989
+Manuel Ugarte,2025-2026,MF,0.0,0.0,0.0,-1.3352,3,Low Impact,-2.0763,0.4989
+Ayden Heaven,2025-2026,DF,0.0,0.0,0.0,-0.9768,3,Low Impact,-1.8895,0.2667
+Noussair Mazraoui,2025-2026,DF,0.183,0.0,0.183,1.2842,0,Key Player,0.209,-0.325
+Joshua Zirkzee,2025-2026,FW,0.0,0.542,0.542,-0.4147,2,Solid Contributor,1.7369,-1.4738
+Altay Bayindir,2025-2026,GK,0.0,0.0,0.0,0.0,3,Low Impact,-1.3803,-0.3662

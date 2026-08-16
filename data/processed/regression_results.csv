@@ -1,0 +1,5 @@
+Target,Column,Coefficient,Intercept,R2
+League Points,pts,22.435,65.9915,0.1311
+League Position (lower=better),pos,-7.5438,5.4029,0.1124
+Goal Difference,gd,52.0811,11.4802,0.1762
+Transfer Spend (M EUR),Transfer_Spend_M,117.2089,185.2125,0.1075
